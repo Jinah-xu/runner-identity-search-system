@@ -1,0 +1,16 @@
+node_modules/
+venv/
+venv_gcn/
+.venv/
+__pycache__/
+.expo/
+dist/
+.env
+.DS_Store
+*.pt
+*.pth
+*.npy
+*.mp4
+*.mov
+*.MOV
+private.pem
